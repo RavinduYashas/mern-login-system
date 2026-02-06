@@ -6,13 +6,13 @@ import { initializeApp } from "firebase/app";
 // Your web app's Firebase configuration
 const firebaseConfig = {
   // apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  apiKey:  "AIzaSyBlkblOrRYheIltVWmYMiWo_IGOj-0LxOE",
-  authDomain: "mern-ry1.firebaseapp.com",
-  projectId: "mern-ry1",
+  apiKey:  "#############################",
+  authDomain: "#####################",
+  projectId: "###########",
   // storageBucket: "mern-ry1.firebasestorage.app",
-    storageBucket: "mern-ry1.appspot.com",
-  messagingSenderId: "55479346404",
-  appId: "1:55479346404:web:cc6f6ffaed1e3a01f678f1"
+    storageBucket: "#########################",
+  messagingSenderId: "#####################",
+  appId: "###############################"
 };
 console.log("ENV KEY:", import.meta.env.VITE_FIREBASE_API_KEY);
 
